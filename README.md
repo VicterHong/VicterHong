@@ -6,10 +6,10 @@ I build **automation & self-hosted tools** — especially ones that give old har
 
 #### 🔭 Featured projects
 
-**🖥️ [MINA — Remote Control for Your Home Machine](https://github.com/VicterHong/mina-remote-control)**
-Security-first daemon to control your home computer from Telegram, Discord, or any HTTP client — shutdown, wake-on-LAN, open apps, live dashboard. Runs on 2–4 GB RAM laptops in ~25 MB RAM. MIT · `231 tests passing`
+**🖥️ MINA, Remote Control for Your Home Machine**
+Security-first daemon to control your home computer from Telegram, Discord, or any HTTP client — shutdown, wake-on-LAN, open apps, live dashboard. Runs on 2–4 GB RAM laptops in ~25 MB RAM. `231 tests passing`
 
-**📦 [Spareparts Inventory System](https://github.com/VicterHong/spareparts-inventory-system)**
+**📦 Spareparts Inventory System**
 Automated inventory & logistics for heavy-equipment spare parts — FastAPI + PostgreSQL + Docker + n8n + Telegram bot.
 
 ---
